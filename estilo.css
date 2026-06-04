@@ -1,0 +1,68 @@
+/* Configuración del fondo de la página */
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Caja blanca que centra todo el contenido */
+.contenedor {
+    background-color: white;
+    max-width: 500px;
+    margin: 0 auto; /* Centra la caja en la pantalla */
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+/* Centrar y dar color al título principal */
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+/* Títulos de las secciones */
+h3 {
+    color: #555;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+/* Estilo para los textos del menú de platos y bebidas */
+p {
+    color: #666;
+    margin: 5px 0;
+}
+
+/* Estilo para todas las cajas de texto y números */
+input[type="text"],
+input[type="number"],
+input[type="date"] {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box; /* Evita que el input se salga de la caja */
+    border: 1px solid #999;
+}
+
+/* Estilo para el botón de mostrar factura */
+input[type="button"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50; /* Color verde */
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Cambio de color cuando pasas el ratón por encima del botón */
+input[type="button"]:hover {
+    background-color: #45a049;
+}
+
+/* Estilo para el recuadro negro donde aparece la factura */
+#resultadoFactura {
+    background-color: #222;
+    color: #fff;
+    padding: 15px;
+    font-family: monospace;
+}

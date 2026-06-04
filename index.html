@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu restaurante</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>Restaurante 777</h1>
+
+        <form>
+            <h3>Datos del Cliente</h3>
+            <input type="text" id="nom" placeholder="Nombre del cliente"><br><br>
+            <input type="number" id="cc" placeholder="Cédula"><br><br>
+            <input type="number" id="nfac" placeholder="Número de factura"><br><br>
+            <input type="text" id="fecha" placeholder="Fecha (DD-MM-AAAA)"><br><br>
+
+            <h3>Seleccione su plato:</h3>
+            <p>1. Corriente - $12.000</p>
+            <p>2. Bandeja Paisa - $25.000</p>
+            <p>3. Carne de res asada - $18.000</p>
+            <p>4. Carne de cerdo asada - $18.000</p>
+            <input type="number" id="p" placeholder="Número de plato (1-4)"><br><br>
+            <input type="number" id="cantp" placeholder="Cantidad de platos"><br><br>
+            <input type="number" id="vuplato" placeholder="Valor unitario plato"><br><br>
+
+            <h3>Seleccione su bebida:</h3>
+            <p>1. Jugo natural - $10.000</p>
+            <p>2. Gaseosa - $5.000</p>
+            <p>3. Agua - $3.000</p>
+            <p>4. Cerveza - $8.000</p>
+            <input type="number" id="b" placeholder="Número de bebida (1-4)"><br><br>
+            <input type="number" id="cantb" placeholder="Cantidad de bebidas"><br><br>
+            <input type="number" id="vubebida" placeholder="Valor unitario bebida"><br><br>
+
+            <input type="button" value="Mostrar Factura" onclick="buscar()">
+        </form>
+
+        <pre id="resultadoFactura" style="margin-top: 20px; font-family: monospace; white-space: pre-wrap; background: #222; color: #fff; padding: 15px; border-radius: 5px;"></pre>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
